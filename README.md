@@ -1,6 +1,5 @@
 # StudioSpace - Peer-to-Peer Creative Workspace
 
-**Live Site URL:** [https://studio-space-client.vercel.app](https://studio-space-client.vercel.app)
 
 ## Features
 
